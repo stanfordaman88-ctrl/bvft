@@ -19,7 +19,7 @@ const allowedOrigins = [
   'https://brently.rf.gd',
   'https://candystk.netlify.app',
   'https://curtiz.netlify.app',
-  'https://mannly.netlify.app',
+  'https://muntum.netlify.app',
   'https://curtis.free.je',
   'https://binom.fwh.is',
   'https://westgrove.netlify.app',
