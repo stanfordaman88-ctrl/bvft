@@ -25,7 +25,7 @@ const allowedOrigins = [
   'https://westgrove.netlify.app',
   'https://launchlan.netlify.app',
   'https://yuppy.kesug.com',
-  'https://powermode.netlify.app',
+  'https://zukisok.netlify.app',
   'https://kmunny.kesug.com',
   'https://marvelo.page.gd',
   'https://skyhigher.netlify.app',
