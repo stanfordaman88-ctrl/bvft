@@ -13,7 +13,7 @@ const allowedOrigins = [
   'https://skyfog.netlify.app',
   'https://cartiz.netlify.app',
   'https://epiphanies.netlify.app',
-  'https://tulinp.netlify.app',
+  'https://cruclz.netlify.app',
   'https://maval.wuaze.com',
   'https://gracab.rf.gd',
   'https://brently.rf.gd',
