@@ -18,7 +18,6 @@ const allowedOrigins = [
   'https://gracab.rf.gd',
   'https://brently.rf.gd',
   'https://candystk.netlify.app',
-  'https://vrent.page.gd',
   'https://carpidem.page.gd',
   'https://curtis.free.je',
   'https://binom.fwh.is',
