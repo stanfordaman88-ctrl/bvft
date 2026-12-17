@@ -26,7 +26,6 @@ const allowedOrigins = [
   'https://yuppy.kesug.com',
   'https://zukisok.netlify.app',
   'https://kmunny.kesug.com',
-  'https://marvelo.page.gd',
   'https://skyhigher.netlify.app',
   'https://freemanny.netlify.app',
   'https://newbill-sigma.vercel.app',
